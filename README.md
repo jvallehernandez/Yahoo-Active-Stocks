@@ -25,8 +25,9 @@ A simple **Flask web app** that scrapes **Yahoo Finance "Most Active" stocks** e
 
 ## 🧩 Installation
 
-### 1️⃣ Clone the Repository
+
 ```bash
+1️⃣ Clone the Repository
 git clone https://github.com/<your-username>/yahoo-most-active-dashboard.git
 cd yahoo-most-active-dashboard
 2️⃣ Create a Virtual Environment
